@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>わたしを推せる、わたしへ。｜アンバサダー3期生募集</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fdfcf9;--surface:#fff;--ink:#2d2d3a;--sub:#555563;--line:#ece7e1;
+  --pink:#e8729a;--pink-s:#fdeaf1;--blue:#3d9fc0;--blue-s:#e7f3f9;--orange:#e5903f;--orange-s:#fdf0e0;
+  --on-accent:#fff;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#1b1a22;--surface:#25242e;--ink:#f3f0f5;--sub:#b3afbd;--line:#3a3846;
+    --pink:#f08fb0;--pink-s:#3a2631;--blue:#7cc4de;--blue-s:#1f3039;--orange:#f2a65f;--orange-s:#3a2d1f;--on-accent:#1b1a22;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1b1a22;--surface:#25242e;--ink:#f3f0f5;--sub:#b3afbd;--line:#3a3846;
+  --pink:#f08fb0;--pink-s:#3a2631;--blue:#7cc4de;--blue-s:#1f3039;--orange:#f2a65f;--orange-s:#3a2d1f;--on-accent:#1b1a22;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.9;line-break:strict;word-break:auto-phrase;font-size:16px;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+h1,h2,h3{line-height:1.5;margin:0;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(24px,6vw,32px);margin-bottom:18px}
+h3{font-size:18px}
+p{margin:0 0 1em}
+.lead{color:var(--sub);max-width:34em}
+.note{font-size:13px;color:var(--sub);line-height:1.7}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:84px 0 72px}
+.hero .c{position:absolute;border-radius:50%;z-index:0}
+.c1{width:340px;height:340px;background:var(--pink-s);top:-120px;left:-110px}
+.c2{width:260px;height:260px;background:var(--blue-s);top:-70px;right:-100px}
+.c3{width:300px;height:300px;background:var(--orange-s);bottom:-130px;right:-80px}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;font-size:14px;font-weight:700;color:var(--pink);border:1.5px solid var(--pink);border-radius:99px;padding:3px 16px;margin-bottom:22px}
+.hero h1{font-size:clamp(40px,12vw,68px);margin-bottom:22px}
+.hero h1 span{display:block}
+.hero h1 span+span{padding-left:1.2em}
+.hero p.sub{font-size:17px;font-weight:500;max-width:30em}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:8px 16px;font-weight:700;font-size:15px}
+.facts b{color:var(--pink);font-size:20px;margin-right:2px}
+
+/* data */
+.data{background:var(--surface);border-block:1px solid var(--line)}
+.chart{margin:30px 0 8px}
+.chart h3{font-size:16px;margin-bottom:4px}
+.chart .src{font-size:12px;color:var(--sub);margin-bottom:14px;line-height:1.6}
+.row{display:grid;grid-template-columns:1fr;gap:4px;margin:14px 0;font-size:14px;font-weight:700}
+.bar{height:30px;background:var(--line);border-radius:99px;overflow:hidden;position:relative}
+.bar i{display:flex;align-items:center;justify-content:flex-end;height:100%;width:var(--w);border-radius:99px;padding-right:12px;font-style:normal;font-size:14px;font-weight:700;color:var(--on-accent);min-width:3.2em}
+.k-pink i{background:var(--pink)}.k-blue i{background:var(--blue)}.k-orange i{background:var(--orange)}
+.stat{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px}
+.stat div{flex:1 1 150px;border-left:4px solid var(--blue);padding-left:14px}
+.stat strong{display:block;font-size:30px;line-height:1.2;color:var(--blue)}
+.stat span{font-size:13px;color:var(--sub);line-height:1.6;display:block}
+.thesis{margin-top:34px;padding:22px;border-radius:20px;background:var(--pink-s)}
+.thesis b{color:var(--pink)}
+
+/* roles */
+.roles{display:grid;gap:14px;margin-top:26px}
+.role{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start;padding:18px;border-radius:20px}
+.role .ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:15px;color:var(--on-accent)}
+.role p{margin:4px 0 0;font-size:15px;color:var(--sub);line-height:1.7}
+.r1{background:var(--pink-s)}.r1 .ic{background:var(--pink)}
+.r2{background:var(--blue-s)}.r2 .ic{background:var(--blue)}
+.r3{background:var(--orange-s)}.r3 .ic{background:var(--orange)}
+
+/* curriculum */
+.lessons{list-style:none;margin:28px 0 0;padding:0;border-left:3px solid var(--line);margin-left:14px}
+.lessons li{position:relative;padding:0 0 22px 28px}
+.lessons li::before{content:"";position:absolute;left:-11px;top:8px;width:19px;height:19px;border-radius:50%;background:var(--bg);border:3px solid var(--pink)}
+.lessons li:nth-child(3n+2)::before{border-color:var(--blue)}
+.lessons li:nth-child(3n)::before{border-color:var(--orange)}
+.lessons small{display:block;color:var(--sub);font-weight:500;font-size:12.5px}
+.lessons strong{font-size:17px}
+.lessons span{display:block;font-size:14.5px;color:var(--sub);line-height:1.7}
+
+/* reward */
+.reward{background:var(--surface);border-block:1px solid var(--line)}
+.big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:18px 0 4px}
+.big strong{font-size:clamp(44px,13vw,64px);color:var(--pink);line-height:1.1}
+.tbl{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:13px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl td:last-child{text-align:right;white-space:nowrap;font-weight:900;font-size:19px}
+.tbl small{display:block;font-weight:400;color:var(--sub)}
+.box{border:2px solid var(--orange);border-radius:18px;padding:18px 20px;margin-top:22px;font-size:14.5px}
+.box b{color:var(--orange)}
+
+/* rules */
+.rules{padding:0;margin:22px 0 0;list-style:none}
+.rules li{padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative;font-size:15.5px}
+.rules li::before{content:"✓";position:absolute;left:4px;top:11px;color:var(--blue);font-weight:900}
+
+/* close */
+.close{position:relative;overflow:hidden;text-align:center;background:var(--pink-s)}
+.close h2{font-size:clamp(28px,8vw,44px);margin-bottom:20px}
+.close p{max-width:30em;margin-inline:auto}
+.foot{padding:36px 0 56px;font-size:12px;color:var(--sub);line-height:1.8}
+.foot ol{padding-left:1.3em;margin:8px 0 0}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (max-width:480px){section{padding:56px 0}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="c c1"></span><span class="c c2"></span><span class="c c3"></span>
+  <div class="wrap">
+    <span class="tag">アンバサダー3期生 募集中</span>
+    <h1><span>わたしを</span><span>推せる、</span><span>わたしへ。</span></h1>
+    <p class="sub">3か月、週1回30分のオンライン講座で、自分を見つめ直す。学んだことを身近な人に伝えたら、報酬も受け取れるプログラムです。</p>
+    <ul class="facts">
+      <li><b>0円</b>受講無料</li>
+      <li><b>3</b>か月・全8回</li>
+      <li>毎月<b>20</b>名限定</li>
+      <li>オンライン・未経験OK</li>
+    </ul>
+  </div>
+</header>
+
+<section class="data" id="why">
+  <div class="wrap">
+    <h2>自分に自信がない人が多い。副業を考える人も増えている。</h2>
+    <p class="lead">日本の若者は自己評価が低めで、働く世代の半数近くが副業をしています。「成長したい」と「収入を増やしたい」は、同じ人の中に同居しています。</p>
+
+    <div class="chart">
+      <h3>「自分に満足している」と答えた20代</h3>
+      <p class="src">出典：内閣府「我が国と諸外国の若者の意識に関する調査」</p>
+      <div class="row"><span>日本</span><div class="bar k-pink"><i style="--w:45%">45%</i></div></div>
+      <div class="row"><span>米国</span><div class="bar k-blue"><i style="--w:86%">86%</i></div></div>
+    </div>
+
+    <div class="chart">
+      <h3>副業をしている人・したい人（日本）</h3>
+      <p class="src">出典：lotsful「副業意識・行動・価値観の定点観測調査」2026年8月（20〜40代の会社員668名）</p>
+      <div class="row"><span>直近半年に実施</span><div class="bar k-pink"><i style="--w:46.7%">46.7%</i></div></div>
+      <div class="row"><span>今後半年に実施予定</span><div class="bar k-orange"><i style="--w:53.9%">53.9%</i></div></div>
+    </div>
+
+    <div class="chart">
+      <h3>副業をしている人・したい人（米国）</h3>
+      <p class="src">出典：LendingTree調査 2026年3月（18〜80歳の2,049名）</p>
+      <div class="row"><span>現在、副業あり</span><div class="bar k-pink"><i style="--w:33%">33%</i></div></div>
+      <div class="row"><span>1年以内に始めそう</span><div class="bar k-orange"><i style="--w:55%">55%</i></div></div>
+    </div>
+    <p class="note">日米で調査対象・質問が異なるため、数値の単純比較はできません。米国の副業実施率は2022年の44%から2026年は33%へ下がる一方、副業者の平均月収は約1,242ドルと上がっています。</p>
+
+    <div class="stat">
+      <div><strong>64.3%</strong><span>副業を認める日本企業の割合（パーソル総研・2025年）。2018年は50.9%</span></div>
+      <div><strong>約1,242ドル</strong><span>米国の副業者の平均月収（LendingTree・2026年）</span></div>
+    </div>
+
+    <div class="thesis">
+      <p><b>私たちの考え：</b>広告の言葉より、信頼している「あの人」の体験談が選ぶきっかけになる時代です。広告費に使う分を、学んで変わった個人に対価として届けます。</p>
+      <p class="note" style="margin:0">※この考えは主催者の仮説です。</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>学ぶ。伝える。シェアする。</h2>
+    <p class="lead">一番の目的は、あなた自身が自分を見つめ直して、自信を持てるようになること。副業はその先にある選択肢のひとつです。</p>
+    <div class="roles">
+      <div class="role r1"><div class="ic">学ぶ</div><div><h3>毎週30分のオンライン講座</h3><p>全8回。受講料はかかりません。自分の価値、環境、過去、未来のビジョンを順番に整理します。</p></div></div>
+      <div class="role r2"><div class="ic">伝える</div><div><h3>レッスンごとの簡単なレポート</h3><p>10〜15分ほどで、気づきと変化を自分の言葉にします。</p></div></div>
+      <div class="role r3"><div class="ic">シェア</div><div><h3>周りの人へ、任意で紹介</h3><p>マネーセミナーや料理教室など、役立つと思ったときだけ。ノルマはありません。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="curriculum" style="padding-top:0">
+  <div class="wrap">
+    <h2>カリキュラム（全8回）</h2>
+    <ol class="lessons" start="0">
+      <li><small>レッスン0</small><strong>時代の正体</strong><span>なぜ今、将来に不安を感じるのか。</span></li>
+      <li><small>レッスン1</small><strong>自分の価値</strong><span>褒められたことを書き出し、欠点を強みに言い換える。</span></li>
+      <li><small>レッスン2</small><strong>環境の力</strong><span>人は一緒にいる5人の平均になる。触れる人と情報を見直す。</span></li>
+      <li><small>レッスン3</small><strong>自分を知る</strong><span>数秘術・MBTI・西洋占星術を、自分を言葉にする入口として使う。</span></li>
+      <li><small>レッスン4</small><strong>過去の棚卸し</strong><span>無意識のブロックに気づき、受け入れ、手放す。</span></li>
+      <li><small>レッスン5</small><strong>ビジョン作り</strong><span>3年後の理想と現在地のギャップを描く。</span></li>
+      <li><small>レッスン6</small><strong>口コミの力</strong><span>自分の経験が誰かの役に立つ。押しつけない伝え方を学ぶ。</span></li>
+      <li><small>レッスン7</small><strong>あなたの選択</strong><span>自分のために学ぶか、必要な人にも伝えるか。選ぶのはあなた。</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="reward" id="reward">
+  <div class="wrap">
+    <h2>報酬のしくみ</h2>
+    <p class="lead">受講料は無料。学び続けること、体験を伝えることに報酬をお支払いします。</p>
+
+    <h3 style="margin-top:28px">保証報酬</h3>
+    <div class="big"><strong>5,000円</strong><span>／月 × 2か月</span></div>
+    <p class="note">条件：レッスン受講とレポートの全提出。レッスン受講後の連続した2か月間、指定口座へ振込。</p>
+
+    <h3 style="margin-top:34px">成果報酬（月10名まで）</h3>
+    <table class="tbl">
+      <tr><th>無料マネーセミナーのご紹介<small>ご紹介した方が参加したとき・1名あたり</small></th><td>5,000円</td></tr>
+      <tr><th>次期アンバサダーのご紹介<small>ご紹介した方が参加したとき・1名あたり</small></th><td>2,500円</td></tr>
+      <tr><th>その他の体験イベントのご紹介<small>料理教室など・ご紹介した方が参加したとき・1名あたり</small></th><td>1,000円</td></tr>
+    </table>
+    <div class="box"><b>報酬があることは、紹介する相手にも必ず伝えます。</b>ご自身が参加しても、成果報酬は発生しません。成果報酬は紹介の結果に応じた金額で、金額を保証するものではありません。報酬額に応じて、ご自身での確定申告が必要です。</div>
+  </div>
+</section>
+
+<section id="rules">
+  <div class="wrap">
+    <h2>安心して参加できるルール</h2>
+    <ul class="rules">
+      <li>友人・知人への強要的な勧誘は禁止です</li>
+      <li>アンバサダー活動と称した別商品の販売・別組織への勧誘は禁止です</li>
+      <li>参加者・候補者の個人情報を第三者へ提供することは禁止です</li>
+      <li>途中離脱は、ご自身の都合でいつでもできます</li>
+      <li>取得する個人情報は、運営とイベント案内にだけ使います</li>
+      <li>ノルマ・紹介人数の義務はありません</li>
+    </ul>
+    <p class="note" style="margin-top:18px">参加費・入会金などの費用負担はありません。</p>
+  </div>
+</section>
+
+<section id="recruit" style="padding-top:0">
+  <div class="wrap">
+    <h2>募集要項</h2>
+    <table class="tbl" style="font-size:15px">
+      <tr><th>期間</th><td style="font-size:16px;white-space:normal">3か月間</td></tr>
+      <tr><th>募集人数</th><td style="font-size:16px;white-space:normal">毎月20名限定</td></tr>
+      <tr><th>形式</th><td style="font-size:16px;white-space:normal">オンライン・週1回30分・未経験OK</td></tr>
+    </table>
+    <h3 style="margin-top:26px">こんな方に</h3>
+    <ul class="rules">
+      <li>自分の価値を高めたい、自信を持ちたい</li>
+      <li>学んだことを行動に落とし込める</li>
+      <li>成長しながら、使えるお金も増やしたい</li>
+      <li>週1回・30分のオンライン受講を続けられる</li>
+    </ul>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <h2>「私を推せる私」で<br>あふれる社会を創る。</h2>
+    <p>たくさんの経験を重ねて、成長し続けている、自信のある人。まずはあなたが自分を推せるようになる。それが、周りに良い影響を与える第一歩です。</p>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b>注記</b></p>
+    <ol>
+      <li>数値は各調査の公表値です。対象・設問が異なるため、日米の数値は直接比較できません。</li>
+      <li>数秘術・占星術・MBTIは、科学的に性格や未来を証明するものではなく、自己理解のヒントとして使います。</li>
+      <li>本ページは広告審査用の掲載イメージです（問い合わせ機能なし）。</li>
+    </ol>
+  </div>
+</footer>
+
+</body>
+</html>
